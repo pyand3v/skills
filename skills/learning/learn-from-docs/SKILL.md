@@ -1,13 +1,17 @@
 ---
 name: learn-from-docs
-description: Guide stateful study of a learner-provided document, chapter, or paper through concise notes and comprehension checks. Use only when explicitly invoked for deliberate source-based learning.
+description: Guide stateful study of a learner-provided document, chapter, or paper through concise notes and comprehension checks. Use when explicitly invoked for deliberate source-based learning or delegated by `ask`.
 ---
 
 # Learn from Docs
 
 Study a learner-provided document, chapter, paper, or documentation section over one or more sessions. The source is the learning anchor; the goal is demonstrated understanding of an agreed scope, not a substitute copy or generic summary.
 
-Use this skill only for an explicit `$learn-from-docs` request. Ordinary requests to summarize or explain a document should remain ordinary answers.
+Use this skill for an explicit `$learn-from-docs` request or when delegated by `ask`. Ordinary requests to summarize or explain a document should remain ordinary answers.
+
+## Learning policy
+
+When delegated by `ask`, retain its active learning policy and scope; it takes precedence over any conflicting examples, scaffolds, or workflow instructions here. For direct invocation, read [the shared learning policy](../ask/references/LEARNING-POLICY.md) if available. If it is not installed, follow these minimum rules: keep responses proportionate, provide no code examples unless explicitly requested (then only minimal, independent illustrations), never complete the learner's actual task or give its solution through accumulated hints, and provide relevant verified references when available. Explain concepts and correct misconceptions directly without doing the learner's work. Do not create a workspace merely to answer a simple question.
 
 ## Study workspace
 

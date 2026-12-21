@@ -1,13 +1,17 @@
 ---
 name: learn-by-building
-description: Guide deliberate learning through small, verified project increments and durable build records. Use only when explicitly invoked to learn by making a concrete outcome.
+description: Guide deliberate learning through small, verified project increments and durable build records. Use when explicitly invoked to learn by making a concrete outcome or delegated by `ask`.
 ---
 
 # Learn by Building
 
 Turn a concrete outcome into a small project-based learning path. The goal is demonstrated capability through an incrementally working artifact, not merely shipping a result or receiving a long tutorial.
 
-Use this skill only for an explicit `$learn-by-building` request. Ordinary implementation requests should remain ordinary implementation work.
+Use this skill for an explicit `$learn-by-building` request or when delegated by `ask`. Ordinary implementation requests should remain ordinary implementation work.
+
+## Learning policy
+
+When delegated by `ask`, retain its active learning policy and scope; it takes precedence over any conflicting examples, scaffolds, or workflow instructions here. For direct invocation, read [the shared learning policy](../ask/references/LEARNING-POLICY.md) if available. If it is not installed, follow these minimum rules: keep responses proportionate, provide no code examples unless explicitly requested (then only minimal, independent illustrations), never complete the learner's actual task or give its solution through accumulated hints, and provide relevant verified references when available. Explain concepts and correct misconceptions directly without doing the learner's work. Do not create a workspace merely to answer a simple question.
 
 ## Build workspace
 
@@ -57,7 +61,7 @@ For each increment:
 
 1. State its narrow outcome, capability it practices, boundary, and verification before changing the artifact.
 2. Explain only the concepts or decision context needed for this increment.
-3. Let the learner make meaningful choices and attempt the work. Provide proportionate guidance; do not silently complete the learning-critical part for them.
+3. Let the learner make meaningful choices and attempt the work. Provide proportionate guidance; never complete the learning-critical part for them, even with permission to edit. Approval for side effects does not override learner ownership.
 4. Verify the stated behavior with an appropriate observable check: a test, build, command output, manual scenario, reviewable diff, or concrete explanation. Follow `references/VERIFICATION-GUIDELINES.md`.
 5. Record the increment outcome, evidence, remaining gap, and next smallest step in `increments/` and `PROGRESS.md`. Record important trade-offs in `DECISIONS.md`.
 

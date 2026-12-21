@@ -1,13 +1,17 @@
 ---
 name: explain-back
-description: Test a learner's understanding by having them explain a concept, then provide targeted feedback. Use only when explicitly invoked for deliberate retrieval and correction.
+description: Test a learner's understanding by having them explain a concept, then provide targeted feedback. Use when explicitly invoked for deliberate retrieval and correction or delegated by `ask`.
 ---
 
 # Explain Back
 
 Have the learner explain a concept in their own words before giving feedback. The goal is to surface a usable mental model, reinforce what is correct, and correct the smallest meaningful gap or misconception.
 
-Use this skill only for an explicit `$explain-back` request. Ordinary requests for explanation or clarification should remain ordinary answers.
+Use this skill for an explicit `$explain-back` request or when delegated by `ask`. Ordinary requests for explanation or clarification should remain ordinary answers.
+
+## Learning policy
+
+When delegated by `ask`, retain its active learning policy and scope; it takes precedence over any conflicting examples, scaffolds, or workflow instructions here. For direct invocation, read [the shared learning policy](../ask/references/LEARNING-POLICY.md) if available. If it is not installed, follow these minimum rules: keep responses proportionate, provide no code examples unless explicitly requested (then only minimal, independent illustrations), never complete the learner's actual task or give its solution through accumulated hints, and provide relevant verified references when available. Explain concepts and correct misconceptions directly without doing the learner's work. Do not create a workspace merely to answer a simple question.
 
 ## Find the learning context
 

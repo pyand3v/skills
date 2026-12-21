@@ -1,13 +1,17 @@
 ---
 name: teach
-description: Teach any topic through stateful lessons, practice, and evidence of learning. Use only when explicitly invoked to start or continue deliberate learning.
+description: Teach any topic through stateful lessons, practice, and evidence of learning. Use when explicitly invoked to start or continue deliberate learning or delegated by `ask`.
 ---
 
 # Teach
 
 Teach a topic over multiple sessions. The goal is demonstrated capability, not a long explanation or a generic curriculum.
 
-Use this skill only for an explicit `$teach` request, or when a documented specialization directs you here. Ordinary questions should remain ordinary answers.
+Use this skill for an explicit `$teach` request, when delegated by `ask`, or when a documented specialization directs you here. Ordinary questions should remain ordinary answers.
+
+## Learning policy
+
+When delegated by `ask`, retain its active learning policy and scope; it takes precedence over any conflicting examples, scaffolds, or workflow instructions here. For direct invocation, read [the shared learning policy](../ask/references/LEARNING-POLICY.md) if available. If it is not installed, follow these minimum rules: keep responses proportionate, provide no code examples unless explicitly requested (then only minimal, independent illustrations), never complete the learner's actual task or give its solution through accumulated hints, and provide relevant verified references when available. Explain concepts and correct misconceptions directly without doing the learner's work. Do not create a workspace merely to answer a simple question.
 
 ## Teaching workspace
 

@@ -1,13 +1,17 @@
 ---
 name: practice-recall
-description: Strengthen learning through short retrieval-practice rounds and evidence-based feedback. Use only when explicitly invoked to review existing learning material.
+description: Strengthen learning through short retrieval-practice rounds and evidence-based feedback. Use when explicitly invoked to review existing learning material or delegated by `ask`.
 ---
 
 # Practice Recall
 
 Run a short, effortful recall session that strengthens existing learning. The learner should retrieve and apply ideas before seeing corrections; the goal is durable knowledge, not a score or another explanation.
 
-Use this skill only for an explicit `$practice-recall` request. Ordinary questions or requests to explain material should remain ordinary answers.
+Use this skill for an explicit `$practice-recall` request or when delegated by `ask`. Ordinary questions or requests to explain material should remain ordinary answers.
+
+## Learning policy
+
+When delegated by `ask`, retain its active learning policy and scope; it takes precedence over any conflicting examples, scaffolds, or workflow instructions here. For direct invocation, read [the shared learning policy](../ask/references/LEARNING-POLICY.md) if available. If it is not installed, follow these minimum rules: keep responses proportionate, provide no code examples unless explicitly requested (then only minimal, independent illustrations), never complete the learner's actual task or give its solution through accumulated hints, and provide relevant verified references when available. Explain concepts and correct misconceptions directly without doing the learner's work. Do not create a workspace merely to answer a simple question.
 
 ## Find the recall context
 

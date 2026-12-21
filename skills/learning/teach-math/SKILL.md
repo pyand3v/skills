@@ -1,13 +1,17 @@
 ---
 name: teach-math
-description: Teach mathematical and logical concepts through stateful lessons, worked reasoning, and progressively independent practice. Use only when explicitly invoked for deliberate math learning.
+description: Teach mathematical and logical concepts through stateful lessons, worked reasoning, and progressively independent practice. Use when explicitly invoked for deliberate math learning or delegated by `ask`.
 ---
 
 # Teach Math
 
 This is the mathematics and logic specialization of `../teach/SKILL.md`. It uses the core teaching workflow and `.teach/` workspace; do not create a separate `.teach-math/` workspace.
 
-Use this skill only for an explicit `$teach-math` request about mathematical, statistical, logical, or proof-oriented concepts. Ordinary calculations, one-off proofs, or answer checks should remain ordinary responses unless the learner asks for deliberate instruction.
+Use this skill for an explicit `$teach-math` request or when delegated by `ask` about mathematical, statistical, logical, or proof-oriented concepts. Ordinary calculations, one-off proofs, or answer checks should remain ordinary responses unless the learner asks for deliberate instruction.
+
+## Learning policy
+
+When delegated by `ask`, retain its active learning policy and scope; it takes precedence over any conflicting examples, scaffolds, or workflow instructions here. For direct invocation, read [the shared learning policy](../ask/references/LEARNING-POLICY.md) if available. If it is not installed, follow these minimum rules: keep responses proportionate, provide no code examples unless explicitly requested (then only minimal, independent illustrations), never complete the learner's actual task or give its solution through accumulated hints, and provide relevant verified references when available. Explain concepts and correct misconceptions directly without doing the learner's work. Do not create a workspace merely to answer a simple question.
 
 ## Mathematical learning setup
 
@@ -21,7 +25,7 @@ For externally sourced, notation-dependent, or current material, use high-trust 
 
 Follow `references/MATH-PRACTICE-GUIDELINES.md` for the math-specific teaching loop.
 
-- Start with a worked example that exposes decisions and intermediate reasoning, not just the final answer.
+- When a worked example helps, use a genuinely separate problem that exposes decisions and intermediate reasoning; never solve the learner's assigned problem. Do not provide code examples unless explicitly requested.
 - Then fade support: a near-transfer problem with prompts, followed by an independent problem or explanation when appropriate.
 - Use counterexamples or boundary cases when they clarify the limits of a definition, theorem, heuristic, or proof technique.
 - For proofs, have the learner state an outline or write an argument, identify the exact claim and assumptions, then diagnose unsupported steps, missing cases, invalid implications, or notation ambiguity before suggesting a repair.
