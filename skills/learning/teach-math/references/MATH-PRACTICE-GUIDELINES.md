@@ -11,7 +11,7 @@ Choose the smallest practice sequence that gives the learner useful evidence abo
 
 ## Progressive independence
 
-1. Work one representative example while making the choices visible.
+1. When useful, work a separate representative example while making choices visible; never work the learner's actual assigned problem.
 2. Give a near-transfer problem with only the prompts the learner needs.
 3. Ask for an independent solution, explanation, proof outline, or critique.
 
@@ -21,7 +21,7 @@ Vary one meaningful dimension between problems. Do not create a long problem set
 
 - Ask the learner to identify the precise statement, quantifiers or domain, and assumptions before judging a proof.
 - Separate a statement being true from the presented argument proving it.
-- Locate the first unsupported inference, missing case, circular step, or ambiguous term; explain the local repair before rewriting the whole proof.
+- Locate the first unsupported inference, missing case, circular step, or ambiguous term; explain the local repair without rewriting the learner's whole proof.
 - Use a counterexample to refute an overgeneralization, and verify that it satisfies the stated assumptions.
 - Treat a complete proof as demonstrated only when the learner can explain the key structure and dependencies, not merely reproduce notation.
 
